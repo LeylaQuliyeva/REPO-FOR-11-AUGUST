@@ -1,0 +1,22 @@
+.ana{
+    height: 500px;
+    width: 100%;
+    border: 2px solid rgb(56, 135, 161);
+    background-color: lightblue;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.bala{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(245, 147, 112);
+    border: 2px solid rgb(255, 70, 3);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
